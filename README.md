@@ -1,33 +1,66 @@
-# populus-tremuloides-genet-analyses
-R code for genet-level population genetic analyses of trembling aspen 
-# Genet-level population genetic analyses of trembling aspen (*Populus tremuloides*)
+Genet-level population genetic analyses of trembling aspen (Populus tremuloides)
 
-This repository contains the R code used to perform the genet-level
-population genetic analyses reported in the manuscript.
+This repository contains the R code and associated input files used to perform the genet-level population genetic analyses reported in the following publication.
 
-## Analyses
+Associated publication
+
+Quiescent subterranean genotype bank in trembling aspen (Populus tremuloides) revealed by disturbance and maintained through root grafting
+
+Nataliia Kryvda, Ilga M. Porth, Roos Goessen, Mebarek Lamara, and Annie DesRochers.
+
+New Phytologist
+
+First published: 03 December 2026
+
+DOI: 10.1111/nph.71802
+
+View the published article
+
+Repository contents
+
+This repository contains the R script and input files used for the genet-level population genetic analyses reported in the published manuscript and supplementary material.
+
+File	Description
+genet_level_population_genetics.R	Main R script for genet-level population genetic analyses
+clonal_groups.xlsx	Information on clonal groups
+dataset_1.xlsx	Dataset used in the analyses
+README.md	Repository documentation
+Analyses
 
 The R script performs the following analyses:
 
-- Construction of consensus genotypes
-- Observed heterozygosity (Ho)
-- Expected heterozygosity (Hs)
-- Inbreeding coefficient (FIS)
-- Average number of alleles per locus
-- Allelic richness
-- Weir & Cockerham FST
-- Hedrick's standardized G''ST
-- Jost's D
+Construction of consensus genotypes
+Observed heterozygosity (Ho)
+Expected heterozygosity (Hs)
+Inbreeding coefficient (FIS)
+Average number of alleles per locus
+Allelic richness
+Weir and Cockerham's FST
+Hedrick's standardized G''ST
+Jost's D
+Input data
 
-## R script
+The analyses require the following input files:
 
-The main analysis script is:
+VCF file:
 
-`genet_level_population_genetics.R`
+second_filters_m4_p80_x0_s3.canonical.unlinked_0.5_100k.vcf
 
-## Software and R packages
+This file is available from Zenodo:
+
+https://doi.org/10.5281/zenodo.23169870
+
+Additional input files:
+
+clonal_groups.xlsx
+dataset_1.xlsx
+
+Both Excel files are available directly in this GitHub repository.
+
+Software and R packages
 
 The analyses were performed using R and require the following packages:
+
 vcfR
 openxlsx
 dplyr
@@ -35,8 +68,9 @@ adegenet
 hierfstat
 mmod
 
-The packages can be installed in R using:
+The required packages can be installed using:
 
+r
 install.packages(c(
   "vcfR",
   "openxlsx",
@@ -46,21 +80,30 @@ install.packages(c(
   "mmod"
 ))
 
-## Input files
+Reproducibility
 
-The analyses require the following input files:
+The R code provided in this repository corresponds to the genet-level population genetic analyses reported in the published manuscript and supplementary material.
 
-second_filters_m4_p80_x0_s3.canonical.unlinked_0.5_100k.vcf — available from Zenodo: (https://doi.org/10.5281/zenodo.23169870)
+To reproduce the analyses:
 
-clonal_groups.xlsx — available in this GitHub repository.
+Download the VCF file from Zenodo.
+Download clonal_groups.xlsx and dataset_1.xlsx from this GitHub repository.
+Install the required R packages.
+Run genet_level_population_genetics.R in R.
+Code and data availability
 
-dataset_1.xlsx — available in this GitHub repository.
+The R scripts and associated input files used for the genet-level population genetic analyses are publicly available in this repository.
 
-## Reproducibility
+The original VCF file is archived on Zenodo (https://doi.org/10.5281/zenodo.23169870).
 
-The R code provided in this repository corresponds to the analyses
-reported in the manuscript and supplementary material.
+These resources support the reproducibility of the analyses reported in the associated New Phytologist publication.
 
-## Code availability
+Citation
 
-The R scripts used for the analyses are publicly available in this repository.
+If you use the code or associated data provided in this repository, please cite the original publication:
+
+Kryvda, N., Porth, I. M., Goessen, R., Lamara, M., & DesRochers, A. (2026). Quiescent subterranean genotype bank in trembling aspen (Populus tremuloides) revealed by disturbance and maintained through root grafting. New Phytologist. https://doi.org/10.1111/nph.71802
+
+Contact
+
+For questions regarding the code or analyses, please contact the authors of the associated publication.
